@@ -60,3 +60,34 @@ Consider exploring tools from these categories:
 | **Demonstrated understanding of how tools fit into development workflows** | **Showed some understanding of professional context** | **Focused only on tool features without workflow context** |
 
 > 💡 **Research Tip**: Look for tools mentioned in job postings for web developers, check popular developer surveys, or explore the dependencies used by successful open-source projects on GitHub!
+
+
+
+
+Vue.js - Frontend Framework
+
+Purpose: Vue.js is a progressive framework used to build user interfaces and single-page applications. Developers like it because it’s lightweight, easy to learn, and flexible enough to scale from small components to large applications.
+
+Documentation: https://vuejs.org/
+
+Workflow Integration: It typically sits in the frontend layer, handling UI rendering and user interaction while communicating with backend APIs.
+
+⸻
+
+Docker - Containerization Tool
+
+Purpose: Docker allows developers to package applications and their dependencies into containers, ensuring consistent environments across development, testing, and production. It reduces the classic “it works on my machine” problem and simplifies deployment.
+
+Documentation: https://docs.docker.com/
+
+Workflow Integration: It is used throughout development and deployment pipelines to standardize environments and streamline CI/CD processes.
+
+⸻
+
+Webpack - Build Tool / Module Bundler
+
+Purpose: Webpack bundles JavaScript, CSS, and other assets into optimized files for production. It enables features like code splitting, hot module replacement, and asset optimization, improving performance and developer productivity.
+
+Documentation: https://webpack.js.org/
+
+Workflow Integration: It runs during the build step, transforming and bundling source files before deployment.
